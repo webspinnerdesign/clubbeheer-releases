@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.75.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.75.1/webspinner-toolbox-wordpress-0.75.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.75.1",
+  "version": "0.75.2",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.75.2/webspinner-toolbox-wordpress-0.75.2.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.75.2",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
-  "date": "2026-12-19",
-  "changelog": "<h4>0.75.1</h4><ul><li>Hersteld: `admintools_setup` stopte met \"getDefaultConfig() on null\". De wizard van Admin Tools vraagt zijn .htaccess-maker zonder voorvoegsel op; via de koppeling (niet in het beheer) vond Joomla die niet. Nieuw tussenstuk `Service/AdminPrefixFactory` gebruikt dan Administrator. Test: `tests/adminprefix_test.php`.</li></ul>"
+  "date": "2026-12-20",
+  "changelog": "<h4>0.75.2</h4><ul><li>Hersteld: Guard sloeg alarm op een **kopie van de site in een submap** (bijv. `testkopie/`). In zo'n kopie kende Guard de maprollen niet, zag hij zijn eigen bestanden en die van Admin Tools (die aanvalspatronen bevatten) aan voor webshells en zette ze in quarantaine. Nu krijgt een Joomla- of WordPress-kopie tot 2 mappen diep dezelfde maprollen als de site (`GuardFiles::nestedRoots`), en een nieuwe kopie geeft één melding \"Nieuwe kopie van de site in map …/\" in plaats van een melding per .htaccess en PHP-bestand. Echte kwaadaardige code in de kopie gaat nog steeds in quarantaine. Test: `tests/guard_nested_test.php`.</li></ul>"
 }

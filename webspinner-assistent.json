@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.75.2",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.75.2/webspinner-toolbox-wordpress-0.75.2.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.75.2",
+  "version": "0.76.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.76.0/webspinner-toolbox-wordpress-0.76.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.76.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-20",
-  "changelog": "<h4>0.75.2</h4><ul><li>Hersteld: Guard sloeg alarm op een **kopie van de site in een submap** (bijv. `testkopie/`). In zo'n kopie kende Guard de maprollen niet, zag hij zijn eigen bestanden en die van Admin Tools (die aanvalspatronen bevatten) aan voor webshells en zette ze in quarantaine. Nu krijgt een Joomla- of WordPress-kopie tot 2 mappen diep dezelfde maprollen als de site (`GuardFiles::nestedRoots`), en een nieuwe kopie geeft één melding \"Nieuwe kopie van de site in map …/\" in plaats van een melding per .htaccess en PHP-bestand. Echte kwaadaardige code in de kopie gaat nog steeds in quarantaine. Test: `tests/guard_nested_test.php`.</li></ul>"
+  "changelog": "<h4>0.76.0</h4><ul><li>Nieuw gereedschap `save_baforms_submissions` (alleen superbeheerders, alleen Joomla; wens eigenaar): bewaart alle inzendingen van BaForms (Balbooa) in één CSV-bestand buiten de website (`webspinner-bewaard/` boven public_html, map 700 met `Require all denied`, bestand 600, nooit overschrijven), zodat BaForms veilig weg kan (Balbooa eruit). Antwoord bevat alleen aantallen, formulieren en datums, geen persoonsgegevens; cellen die met = + - @ beginnen worden onschadelijk gemaakt voor Excel. Mail aan de eigenaar en regel in het actielog. Het antwoord noemt ook de veldnamen (zonder inhoud), de herkende vorm en tot wanneer het bestand bewaard blijft.</li><li>Nieuw gereedschap `import_baforms_submissions` (superbeheerder, Joomla; wens eigenaar): neemt de bewaarde inzendingen over in FormSpin onder het nieuwe formulier (map: oude titel → FormSpin-id). Alleen de laatste 12 maanden (`months` 1–36), eerst altijd een proef met alleen aantallen, nooit dubbel (`page` = `baforms:<id>`), als gelezen met de oorspronkelijke datum en de regel *Herkomst: overgenomen uit het oude formulier*. Herkent BaForms-velden (`label|-_-|waarde_-_…`), JSON en regels \"Label: waarde\"; anders alles in één veld Bericht.</li><li>Bewaartermijn (AVG): de dagelijkse taak ruimt bewaarde BaForms-bestanden ouder dan 183 dagen (6 maanden) op (`BaformsExport::cleanup`).</li><li>Test: `tests/baforms_export_test.php`.</li></ul>"
 }

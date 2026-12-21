@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.82.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.82.0/webspinner-toolbox-wordpress-0.82.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.82.0",
+  "version": "0.82.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.82.1/webspinner-toolbox-wordpress-0.82.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.82.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-21",
-  "changelog": "<h4>0.82.0</h4><ul><li>Nieuw: YOOtheme-builderwidgets in WordPress (bijv. de footer of top) lezen en wijzigen via de koppeling: `read_module` geeft `layout_nodes`, `propose_module_change` met `layout_edits` (zoals buildermodules in Joomla al konden), met back-up en terugzetten. Leest de widget niet, dan zegt `read_module` welke velden er zijn (`not_readable`). Aanleiding: footer van devenehoeve.nl was niet aan te passen vanaf de telefoon. Wens eigenaar.</li><li>Nieuw: datumregel voor elk YOOtheme-onderdeel: `visible_from` (tonen vanaf) en/of `visible_until` (tonen tot en met), als dag 03-01-2027. De Toolbox zet het onderdeel elk uur zelf aan of uit op pagina's, berichten, artikelen, buildermodules en builderwidgets (Core\\Schedule; WordPress WpSchedule via WP-Cron, Joomla JoomlaSchedule via de systeemplugin na het antwoord aan de bezoeker). Werkt zonder Essentials. Geen AI nodig. Test `schedule_test.php`. Wens eigenaar (feestdagen-openingstijden die op 4 januari vanzelf weg moeten).</li></ul>"
+  "changelog": "<h4>0.82.1</h4><ul><li>Builderwidgets die één los onderdeel bewaren (geen hele layout, bijv. de widget Openingstijden op devenehoeve.nl) zijn nu ook te lezen, te wijzigen en hebben de datumregel; ze blijven als los onderdeel opgeslagen. Onleesbare builderwidget: `read_module` geeft ook het begin van de inhoud.</li></ul>"
 }

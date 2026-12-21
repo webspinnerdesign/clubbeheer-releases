@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.78.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.78.0/webspinner-toolbox-wordpress-0.78.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.78.0",
+  "version": "0.78.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.78.1/webspinner-toolbox-wordpress-0.78.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.78.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-21",
-  "changelog": "<h4>0.78.0</h4><ul><li>Nieuw: **plan van de assistent** op de opdrachtpagina (Joomla en WordPress; wens eigenaar, idee uit Beautiful UI). Bovenaan staan alle voorstellen van de opdracht als stappen met een voortgangsbalk (\"2 van 4 afgehandeld\"); de eerstvolgende die op jou wacht is gemarkeerd en elke stap is in zijn geheel klikbaar naar het voorstel. Vervangt de oranje balk \"N voorstellen wachten\". Vervangen voorstellen tellen niet mee (`Core\\TaskPlan::plan/render`, alles ge-escaped).</li><li>Nieuw: **zien wat de assistent doet** terwijl hij werkt: onder \"De assistent is bezig\" verschijnen de stappen in gewone taal (pagina's bekeken, voorstel gemaakt, vindbaarheid nagekeken, foto's, ...) met een draaiend bolletje bij de huidige stap. De agent bewaart tijdens het werk alleen de namen van de gebruikte gereedschappen in `transcript` (`TaskPlan::liveJson`; aan het eind overschreven door het volledige gesprek); job.js vraagt elke 3 seconden de voortgang op (Joomla `task=job.progress`, WordPress `admin-post wsa_progress`; token/nonce en recht vragen of goedkeuren). Er gaat geen inhoud naar de pagina, alleen soorten en aantallen. Een opdracht die in een ander tabblad loopt, ververst nu zodra hij klaar is in plaats van elke 8 seconden.</li><li>Test: `tests/taskplan_test.php`.</li></ul>"
+  "changelog": "<h4>0.78.1</h4><ul><li>Pakket verwijderen (uninstall_extension, Joomla): de onderdelen worden ook uit het pakketmanifest gelezen (oudere pakketten zoals BaForms hebben een verouderd package_id), zodat de controles alle onderdelen zien; de melding noemt het echte aantal verwijderde onderdelen in plaats van \"0 onderdelen\".</li><li>Voorstellen die geen artikel zijn (instellingen, meldingen, formulieren, blokken) krijgen geen voorbeeld meer; dat gaf \"Voorbeeld kon niet worden gemaakt: Artikel 0 bestaat niet meer\". Joomla en WordPress.</li><li>seo_audit via de koppeling stopt na 20 seconden en gaat verder met next_offset, zodat grote sites geen 'Bad Gateway' meer geven. Het SEO-scherm en de maandelijkse controle doen nog steeds alles in één keer.</li></ul>"
 }

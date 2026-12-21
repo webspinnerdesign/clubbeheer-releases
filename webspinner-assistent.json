@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.79.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.79.0/webspinner-toolbox-wordpress-0.79.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.79.0",
+  "version": "0.80.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.80.0/webspinner-toolbox-wordpress-0.80.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.80.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-21",
-  "changelog": "<h4>0.79.0</h4><ul><li>Meldingsmails (onderhoudsrapport, Guard, automatische updates, waarschuwingen) zijn nu nette HTML-mails: kop met de sitenaam, gekleurde rondjes in plaats van [ROOD]/[ORANJE]/[GROEN]/[INFO], titel vet met uitleg eronder en de link naar het beheer als knop. De platte tekst gaat als tweede versie mee. Core\\StatusMail; Joomla via MonthlyTask::mail, WordPress via WpPlatform::statusMail. Wens eigenaar.</li></ul>"
+  "changelog": "<h4>0.80.0</h4><ul><li>Nieuw: Guard-meldingen afvinken via de koppeling met de Claude-app (`guard_ack`, hooguit 50 per keer) en de aanbevolen beschermingen van Admin Tools aanzetten (`guard_atfix`, zelfde als de knop \"Aanzetten in Admin Tools\", terug te draaien). Alleen voor de superbeheerder via de app (Core\\SiteAdmin, volledig beheer aan), niet voor de assistent op de site; de eigenaar krijgt een mail en het staat in het actielog. Ernstige meldingen (inbraak, kwaadaardige code, nieuwe superbeheerder) en toestandsmeldingen blijven voor het beheer. Afvinken via de app komt in een logboek (`ack_log`). Joomla en WordPress. Wens eigenaar.</li><li>Meldingsmails (onderhoudsrapport, Guard, automatische updates, waarschuwingen) zijn nu nette HTML-mails: kop met de sitenaam, gekleurde rondjes in plaats van [ROOD]/[ORANJE]/[GROEN]/[INFO], titel vet met uitleg eronder en de link naar het beheer als knop. De platte tekst gaat als tweede versie mee. Core\\StatusMail; Joomla via MonthlyTask::mail, WordPress via WpPlatform::statusMail. Wens eigenaar.</li></ul>"
 }

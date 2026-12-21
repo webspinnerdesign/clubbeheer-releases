@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.82.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.82.1/webspinner-toolbox-wordpress-0.82.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.82.1",
+  "version": "0.83.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.83.0/webspinner-toolbox-wordpress-0.83.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.83.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-21",
-  "changelog": "<h4>0.82.1</h4><ul><li>Builderwidgets die één los onderdeel bewaren (geen hele layout, bijv. de widget Openingstijden op devenehoeve.nl) zijn nu ook te lezen, te wijzigen en hebben de datumregel; ze blijven als los onderdeel opgeslagen. Onleesbare builderwidget: `read_module` geeft ook het begin van de inhoud.</li></ul>"
+  "changelog": "<h4>0.83.0</h4><ul><li>Nieuw (Joomla): instellingen (Opties) van **alle componenten** op de site via de koppeling, zoals Clubspin, Clubspin Social, Bedrijvengids, FormSpin en Joomla-onderdelen. `list_component_settings` geeft de componenten en per component alle instellingen met label uit het optiescherm, waarde, keuzes en of je ze kunt wijzigen; `propose_component_setting` stelt een wijziging voor met back-up en terugzetten. Sleutels en wachtwoorden worden nooit getoond of gezet (ook niet binnen lijsten), lijsten en bijzondere velden gaan in het beheer. Kerncomponenten die de site kunnen openzetten (updates, uploads/media, gebruikers en registratie, installeren, configuratie, templates, plugins) staan er niet in. Alleen voor superbeheerders.</li><li>Nieuw: `list_social_applications`: aanmeldingen in Clubspin Social (wachtend, goedgekeurd, afgewezen) met datum als dag-maand-jaar, of het account actief is, de motivatie, de aanmeldinstelling en het meldadres, plus het aantal recente geblokkeerde accounts zonder aanmelding. Alleen lezen. Aanleiding: meldadres en verdwenen aanmeldingen op de pool-site.</li></ul>"
 }

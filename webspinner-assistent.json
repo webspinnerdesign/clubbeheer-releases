@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.88.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.88.0/webspinner-toolbox-wordpress-0.88.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.88.0",
+  "version": "0.89.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.89.0/webspinner-toolbox-wordpress-0.89.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.89.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-22",
-  "changelog": "<h4>0.88.0</h4><ul><li>Nieuwe pakketten: Onderhoud heet nu **Zorgeloos** en Plus heet **Groei**. Zorgeloos heeft nu ook **pop-ups** en **bezoekerscijfers** in het klantdashboard.</li><li>Nieuw: **losse onderdelen per klant** (nieuwsbrief, geavanceerde formulieren, vertalen) uit de licentiesleutel, boven op het pakket. De nieuwsbrief staat dan vanzelf in het klantdashboard. Nodig: licentieplugin 1.5.0 op webspinnerdesign.nl.</li><li>Bestaande sleutels blijven werken; wie eerder Plus-onderdelen had, houdt ze.</li></ul>"
+  "changelog": "<h4>0.89.0</h4><ul><li>Nieuw: de **proefmaand**. Bij elke uitgave komt vanzelf een kleine proefversie mee (Joomla en WordPress) met alleen Guard en een eerste blik op de vindbaarheid; de code van de andere onderdelen zit er niet in. De website meldt zich zelf aan bij de licentieserver, de proef stopt na 30 dagen vanzelf en verandert niets aan de site. Neemt de klant een pakket, dan haalt de site zelf de complete Toolbox binnen.</li><li>De Toolbox ruimt een proefversie op die nog op de site staat.</li><li>Hersteld: op Joomla 5.0 tot en met 5.2 kon de site na het installeren van de Toolbox plat gaan door een verschil in hoe Joomla plugins start. Werkt nu op alle versies van Joomla 5 en 6.</li></ul>"
 }

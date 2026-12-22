@@ -3,9 +3,9 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.29</version>
+    <version>1.1.30</version>
     <addition>
-      <item>**Aanmelden voor de nieuwsbrief weer mogelijk.** In 1.1.28 verdween met de oude nieuwsbrief ook de keuze voor leden. Staat</item>
+      <item>**Inlogmail beveiligd.** De link in de mail met de inlogcode nam het siteadres over uit het verzoek. Wie een code aanvroeg voor een ander, kon met een vals adres een link naar een eigen site in die mail krijgen. Nu staat er alleen een link in bij het bekende adres van de site (`live_site`, of de nieuwe optie *Adres van de site voor de inlogmail*); anders alleen de code. Ook de links in de kop en de voet van de mail gebruiken dan het bekende adres. De optie vult zichzelf in zodra een hoofdbeheerder Clubspin in het beheer opent, ook na een verhuizing.</item>
     </addition>
   </changelog>
 </changelogs>

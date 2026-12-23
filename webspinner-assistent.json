@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.94.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.94.0/webspinner-toolbox-wordpress-0.94.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.94.0",
+  "version": "0.95.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.95.0/webspinner-toolbox-wordpress-0.95.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.95.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-23",
-  "changelog": "<h4>0.94.0</h4><ul><li>**De zoekfunctie van de site vindt nu ook de teksten op YOOtheme-pagina's** (Joomla). Joomla kende van zulke pagina's alleen de titel en omschrijving. Een pagina die je opslaat, wordt meteen bijgewerkt; verborgen onderdelen en onderdelen met toegangsregels blijven buiten de zoekresultaten.</li><li>Nieuw gereedschap `search_index` in de koppeling: bekijkt de zoekindex en werkt hem in één keer bij.</li></ul>"
+  "changelog": "<h4>0.95.0</h4><ul><li>**Nieuwsbrief rustig versturen.** De Toolbox verstuurt via de mail van de site hooguit 100 mails per uur, verdeeld over het uur. Het aantal is in te stellen bij Nieuwsbrief → Instellingen en via de koppeling (`nl_per_hour`). Via Brevo geldt deze grens niet.</li><li>**Mislukte mails later opnieuw:** na 1, 4 en 24 uur. Pas na vier pogingen telt een mail als mislukt. Weigert de mailserver er vijf achter elkaar, dan stopt het versturen een uur.</li><li>Het scherm mag dicht: het versturen gaat op de achtergrond verder. Bij de nieuwsbrief staat in gewone taal hoe ver hij is en waarom hij wacht.</li><li>Knop **Stoppen met versturen** bij een nieuwsbrief die nog loopt.</li><li>Hersteld: bij het opslaan van de nieuwsbriefinstellingen in het beheer gingen de soort voet en het mailadres in de voet verloren.</li></ul>"
 }

@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.91.2",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.91.2/webspinner-toolbox-wordpress-0.91.2.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.91.2",
+  "version": "0.91.3",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.91.3/webspinner-toolbox-wordpress-0.91.3.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.91.3",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-23",
-  "changelog": "<h4>0.91.2</h4><ul><li>Hersteld: AI-tegoed bijkopen met iDEAL gaf \"De betaling kon niet worden gestart\" zodra de echte (live) Mollie-sleutel werd gebruikt. Mollie stuurt dan rechtstreeks naar pay.ideal.nl en dat adres werd geweigerd.</li><li>Met FormSpin 0.6.4: dezelfde fout hersteld bij formulieren met betaling.</li></ul>"
+  "changelog": "<h4>0.91.3</h4><ul><li>Het nummer van een voorstel (bijv. #248) staat nu in het stappenplan en op elk voorstel, in Joomla en WordPress. Dat is hetzelfde nummer dat Claude in het gesprek noemt; eerst telde het stappenplan zelf vanaf 1.</li></ul>"
 }

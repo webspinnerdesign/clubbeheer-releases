@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.92.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.92.0/webspinner-toolbox-wordpress-0.92.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.92.0",
+  "version": "0.93.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.93.0/webspinner-toolbox-wordpress-0.93.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.93.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-23",
-  "changelog": "<h4>0.92.0</h4><ul><li>Klantdashboard (Joomla): Clubspin Bedrijvengids krijgt twee tegels, **Bedrijvengids** en **Agenda**, die meteen het goede onderdeel openen. Ze verschijnen als de klant de Bedrijvengids mag beheren.</li></ul>"
+  "changelog": "<h4>0.93.0</h4><ul><li>**AI-tegoed zonder maand en zonder verloop.** Elke klant met Zorgeloos of Groei krijgt één keer een starttegoed van € 10 en koopt daarna zelf bij. Het tegoed blijft staan tot het gebruikt is. Het klantdashboard laat bij bijkopen zien voor hoeveel opdrachten het goed is, zonder verwarrend eurobedrag.</li><li>De mail bij bijna op of op komt nu één keer per keer dat er tegoed bij kwam, en noemt geen maand meer.</li><li>Hersteld: een site die via Webspinner werkt, had daarnaast nog een eigen limiet van € 25 per maand. Wie meer tegoed kocht, kon het daardoor niet allemaal gebruiken. Die tweede limiet geldt daar niet meer.</li><li>Hersteld: met maandlimiet 0 (geen limiet) maakte de maandelijkse SEO-controle nooit voorstellen.</li></ul>"
 }

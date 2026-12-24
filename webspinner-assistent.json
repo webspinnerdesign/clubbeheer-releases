@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.95.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.95.1/webspinner-toolbox-wordpress-0.95.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.95.1",
+  "version": "0.96.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.96.0/webspinner-toolbox-wordpress-0.96.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.96.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
-  "date": "2026-12-23",
-  "changelog": "<h4>0.95.1</h4><ul><li>Licentie volgt HostFact: de site haalt elke dag (was elke week) een verse sleutel op, zodat een ander pakket of een opzegging er snel is.</li><li>De site meldt hoe de licentie ervoor staat, zodat een klant die al met de volledige Toolbox werkt niets kwijtraakt.</li></ul>"
+  "date": "2026-12-24",
+  "changelog": "<h4>0.96.0</h4><ul><li>**Eerst het nieuws, dan de nieuwsbrief** (wens eigenaar, De Hemrik): bij een nieuwe nieuwsbrief staat bovenaan de knop *Nieuwsbericht maken*, en bij een goedgekeurd nieuwsbericht de knop *Zet in een nieuwsbrief* (het bericht staat dan al aangevinkt). Volgorde van het formulier: nieuws en agenda, tekst, aan wie. Het vinkje *ook als nieuwsbericht* staat in het klantdashboard alleen nog als Opdrachten niet in het pakket zit; in het beheer blijft het.</li><li>Nieuw: **agendapunten in de nieuwsbrief** (Joomla, met Clubspin Bedrijvengids): dag, tijd en plaats staan er vanzelf bij. Andere agenda's kunnen meedoen met een koppelplugin (`onWsaNewsletterEvents`).</li><li>De nieuwsbrief laat alleen nog **nieuwsberichten** zien, geen vaste pagina's zoals Contact of Disclaimer.</li><li>Nieuw: een goedgekeurd nieuw bericht kan de klant later nog **online zetten of offline halen**, op de pagina van de opdracht (Joomla en WordPress).</li><li>Hersteld: **een wijziging in de opmaak was pas te zien nadat de browser zijn geheugen had geleegd**. Het stijlbestand van het child theme krijgt nu een nieuw adres zodra het verandert (Joomla en WordPress).</li><li>Hersteld: lukte een foto bij *ook als nieuwsbericht* niet, dan kwam het bericht toch zonder foto online. Nu krijg je eerst een melding.</li></ul>"
 }

@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.96.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.96.1/webspinner-toolbox-wordpress-0.96.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.96.1",
+  "version": "0.97.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.97.0/webspinner-toolbox-wordpress-0.97.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.97.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-24",
-  "changelog": "<h4>0.96.1</h4><ul><li>Klantdashboard, Opdrachten: het **AI-tegoed staat nu onder de eerdere opdrachten** (wens eigenaar). Is het tegoed bijna op of op, dan staat het bovenaan, zodat de klant het op tijd ziet.</li></ul>"
+  "changelog": "<h4>0.97.0</h4><ul><li>**Nieuwsbrief, *Aan wie*: per site kiezen** (wens eigenaar, De Hemrik): in Nieuwsbrief → Instellingen, of via de koppeling (`nl_audience`). *Alleen de eigen groepen* verbergt de automatische groepen (leden en niet-leden) en vinkt niets aan, zodat de klant alleen zijn eigen groepen ziet en altijd zelf kiest. Standaard verandert er niets.</li><li>Een ouder concept dat nog aan een verborgen groep stond, gaat dan naar niemand tot er een groep is gekozen; de knop Versturen staat er pas als er een keuze is.</li><li>**Nieuwsbrief → Groepen: zoeken, op groep filteren en sorteren** (e-mailadres, naam, nieuwste eerst), ook in het klantdashboard (wens eigenaar). De keuze blijft staan nadat je een adres toevoegt of weghaalt.</li><li>Hersteld: een groep liet maar 200 adressen zien; de rest kreeg de nieuwsbrief wel, maar was niet te zien of weg te halen.</li></ul>"
 }

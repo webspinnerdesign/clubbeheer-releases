@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.99.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.99.0/webspinner-toolbox-wordpress-0.99.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.99.0",
+  "version": "0.100.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.100.0/webspinner-toolbox-wordpress-0.100.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.100.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-24",
-  "changelog": "<h4>0.99.0</h4><ul><li>**Guard kijkt teksten direct na bij het opslaan** (wens eigenaar, na opmerking Tim). Plakt iemand verstopte code of een onderdeel van een onbekende andere website in een artikel, module, menu-item of template-stijl (Joomla) of in een pagina, bericht, widget of page-builder (WordPress), dan ziet hij meteen een waarschuwing en krijgt WebSpinner een mail. Eerst zag Guard dat pas bij de ronde van het uur. Het opslaan wordt nooit tegengehouden en de tekst blijft zoals hij is. Hetzelfde punt geeft maar één mail; bij veel meldingen op een dag (hooguit 5 directe mails) bundelt de ronde van het uur de rest.</li></ul>"
+  "changelog": "<h4>0.100.0</h4><ul><li>**Een nieuwe site helemaal via de koppeling bouwen** (Joomla). Drie dingen konden nog niet op een lege site:</li><li>YOOtheme aanzetten als sjabloon van de site en het child theme kiezen (`propose_theme_settings` met `activate`), ook als YOOtheme nog nooit is opgeslagen. Terugzetten brengt het vorige sjabloon terug.</li><li>Een YOOtheme-pagina vanaf nul maken (`propose_new_article` met `layout_edits`, zonder `layout_from`).</li><li>Een pagina van een onderdeel, zoals de Bedrijvengids, in het menu zetten (`propose_menu_item` met `component` en `view`).</li></ul>"
 }

@@ -5,13 +5,13 @@
     <description>Bedrijvengids voor bedrijvenverenigingen: bedrijven, agenda, AED-kaart, offerteaanvraag en YOOtheme-bronnen.</description>
     <element>pkg_bedrijvengids</element>
     <type>package</type>
-    <version>0.26.2</version>
+    <version>0.26.3</version>
     <client>site</client>
-    <infourl title="Clubspin Bedrijvengids 0.26.2">https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/bedrijvengids-v0.26.2</infourl>
+    <infourl title="Clubspin Bedrijvengids 0.26.3">https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/bedrijvengids-v0.26.3</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_bedrijvengids-0.26.2.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_bedrijvengids-0.26.3.zip</downloadurl>
     </downloads>
-    <sha512>fc99844b68c5bf37857bae8d9557e7c9979c17c121faf5b005ca978e6058758366d5dd00ab8d78882052679130ec631e4fd0890ead92a3c62101c4ce2edb8cc0</sha512>
+    <sha512>82e1af9db0a2815136369e0ab085f3f7aa425d7bb7e54eb555a5560b7c185ed08707ea83680ae212b2d31a0dcddb617154990b2f6238b4a1b2c6af075a6a1386</sha512>
     <tags><tag>stable</tag></tags>
     <maintainer>WebSpinner internet service</maintainer>
     <maintainerurl>https://www.webspinnerdesign.nl</maintainerurl>

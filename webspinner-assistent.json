@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.100.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.100.0/webspinner-toolbox-wordpress-0.100.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.100.0",
+  "version": "0.100.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.100.1/webspinner-toolbox-wordpress-0.100.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.100.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
-  "date": "2026-12-24",
-  "changelog": "<h4>0.100.0</h4><ul><li>**Een nieuwe site helemaal via de koppeling bouwen** (Joomla). Drie dingen konden nog niet op een lege site:</li><li>YOOtheme aanzetten als sjabloon van de site en het child theme kiezen (`propose_theme_settings` met `activate`), ook als YOOtheme nog nooit is opgeslagen. Terugzetten brengt het vorige sjabloon terug.</li><li>Een YOOtheme-pagina vanaf nul maken (`propose_new_article` met `layout_edits`, zonder `layout_from`).</li><li>Een pagina van een onderdeel, zoals de Bedrijvengids, in het menu zetten (`propose_menu_item` met `component` en `view`).</li></ul>"
+  "date": "2026-12-25",
+  "changelog": "<h4>0.100.1</h4><ul><li>**Beveiliging: drie punten uit een eigen controle hersteld.**</li><li>Bij het activeren toont de site alleen nog een afdruk van het eenmalige token, zodat een meekijker er geen licentiesleutel mee kan ophalen (werkt met licentieserver 1.9.1 of nieuwer).</li><li>Inloggen met een code: ook als er veel pogingen tegelijk binnenkomen, vervalt een code na 5 fouten.</li><li>Doorgeefluik: lopende opdrachten reserveren tegoed, zodat opdrachten die tegelijk binnenkomen niet ver over het AI-tegoed heen gaan.</li></ul>"
 }

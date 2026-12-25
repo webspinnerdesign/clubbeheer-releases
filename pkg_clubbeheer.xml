@@ -5,13 +5,13 @@
     <description>Clubspin: ledenportaal, cursussen, instructeurs en lesplanning.</description>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.30</version>
+    <version>1.1.31</version>
     <client>site</client>
-    <infourl title="Clubspin 1.1.30">https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/v1.1.30</infourl>
+    <infourl title="Clubspin 1.1.31">https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/v1.1.31</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_clubbeheer-1.1.30.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_clubbeheer-1.1.31.zip</downloadurl>
     </downloads>
-    <sha512>f12d78ef01b335e189789eb0206bf8e107ff029783a5658be8e0ac8c4f6092e386ca2284d2c71e28803225185ff27a1edbd3426832a48ff790e7a23ce4991275</sha512>
+    <sha512>a2844eec2a0996e01c6811007738f7b0ffb92fe704a97305b729221abecd5a95f30229943147c9039050a21913c4951360eca6b5353d6954c416a3e1ffc4d06d</sha512>
     <changelogurl>https://webspinnerdesign.nl/componenten/changelog.xml</changelogurl>
     <tags><tag>stable</tag></tags>
     <maintainer>Webspinner Internet Service</maintainer>

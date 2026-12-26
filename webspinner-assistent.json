@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.100.4",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.100.4/webspinner-toolbox-wordpress-0.100.4.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.100.4",
+  "version": "0.100.5",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.100.5/webspinner-toolbox-wordpress-0.100.5.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.100.5",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-26",
-  "changelog": "<h4>0.100.4</h4><ul><li>**Een filmpje op een YOOtheme-pagina zetten kan nu via de koppeling** (video met startbeeld). Alleen bestanden uit de eigen mediamap van de site; andere adressen worden geweigerd.</li></ul>"
+  "changelog": "<h4>0.100.5</h4><ul><li>Het startbeeld van een filmpje werkt nu echt: de instelling heet in YOOtheme `poster`. Ook een eigen afspeelknop kan erbij (`play_icon`, bij laden na een klik).</li></ul>"
 }

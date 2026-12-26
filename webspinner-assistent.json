@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.101.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.101.1/webspinner-toolbox-wordpress-0.101.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.101.1",
+  "version": "0.102.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.102.0/webspinner-toolbox-wordpress-0.102.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.102.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-26",
-  "changelog": "<h4>0.101.1</h4><ul><li>**Nieuwsbrief: de kopfoto en voetfoto staan nu ook in de bevestigingsmail** na het inschrijven. Het adres van de foto's miste daar de website ervoor, waardoor je een leeg vak zag. Joomla en WordPress.</li></ul>"
+  "changelog": "<h4>0.102.0</h4><ul><li>**Koppel je eigen Claude: de klant kan zijn site aanpassen vanuit zijn eigen Claude-app** (Joomla en WordPress).</li><li>Nieuw onderdeel in het klantdashboard, met uitleg in vijf stappen, het adres met een knop Kopieer, hulp als het niet lukt, foto's klaarzetten en ontkoppelen.</li><li>De koppeling wordt voltooid op de website zelf: inloggen met e-mail en code, dan Toestaan. De klant komt nergens in het beheer.</li><li>Een eigen koppeladres (`/wsa-klant`) met alleen teksten, nieuws, pagina's en foto's. Vormgeving, scripts, instellingen, updates en beveiliging zitten er niet in, en een klantkoppeling werkt niet op het adres van de beheerder.</li><li>Elke wijziging is eerst een voorstel met voorbeeld; de klant geeft akkoord in Claude of in zijn dashboard. Alleen eigen voorstellen, met back-up.</li><li>Kost geen AI-tegoed. Aanzetten per site bij Instellingen → Klantdashboard; staat standaard uit. Voor Zorgeloos en Groei.</li></ul>"
 }

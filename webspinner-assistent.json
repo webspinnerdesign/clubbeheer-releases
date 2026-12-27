@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.102.2",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.102.2/webspinner-toolbox-wordpress-0.102.2.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.102.2",
+  "version": "0.103.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.103.0/webspinner-toolbox-wordpress-0.103.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.103.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-27",
-  "changelog": "<h4>0.102.2</h4><ul><li>**Meldknop op de telefoon heeft nu een naam** voor voorleeshulp en AI: daar staat alleen het icoon. Google PageSpeed (Toegankelijkheid en Agentisch browsen) meldde dit. Joomla en WordPress.</li></ul>"
+  "changelog": "<h4>0.103.0</h4><ul><li>**Paginacache van Joomla veilig te gebruiken** (`Core\\PageCache`, plugin *Systeem - Paginacache*). Die cache kijkt niet naar `allowCache(false)`: een FormSpin-formulier met ingevulde gegevens of het inlogscherm van het klantdashboard kon bij een andere bezoeker verschijnen. Nu worden alleen gewone artikelpagina's bewaard: geen pagina's met een formulier dat verstuurt, FormSpin, een ander onderdeel, een nieuwslijst (Joomla onthoudt filters per bezoeker), een afwijkend adres of een veiligheidscode. Het token van de bezoeker gaat uit de bewaarde pagina.</li><li>Na opslaan in het beheer, in YOOtheme of via de koppeling zijn de bewaarde pagina's meteen leeg, zodat een wijziging direct te zien is.</li></ul>"
 }

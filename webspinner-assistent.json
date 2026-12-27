@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.102.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.102.1/webspinner-toolbox-wordpress-0.102.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.102.1",
+  "version": "0.102.2",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.102.2/webspinner-toolbox-wordpress-0.102.2.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.102.2",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-27",
-  "changelog": "<h4>0.102.1</h4><ul><li>**Beveiliging: https wordt ook herkend als Admin Tools of de hosting het regelt** (in .htaccess), niet alleen via de optie van Joomla. Eerder bleef het punt dan ten onrechte oranje.</li><li>**Sitemap: een pagina op \"niet indexeren\" met een eigen menu-item** staat niet meer in de sitemap (Joomla).</li><li>**SEO: pagina's die op \"niet indexeren\" staan** tellen niet meer als verbeterpunt; ze worden apart genoemd. Joomla en WordPress.</li></ul>"
+  "changelog": "<h4>0.102.2</h4><ul><li>**Meldknop op de telefoon heeft nu een naam** voor voorleeshulp en AI: daar staat alleen het icoon. Google PageSpeed (Toegankelijkheid en Agentisch browsen) meldde dit. Joomla en WordPress.</li></ul>"
 }

@@ -5,13 +5,13 @@
     <description>Webspinner Toolbox: Claude schrijft en onderhoudt de site, met voorbeeld, goedkeuring en terugzetten.</description>
     <element>pkg_webspinnerassistent</element>
     <type>package</type>
-    <version>0.102.1</version>
+    <version>0.102.2</version>
     <client>site</client>
-    <infourl title="Webspinner Toolbox 0.102.1">https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.102.1</infourl>
+    <infourl title="Webspinner Toolbox 0.102.2">https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.102.2</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.102.1/webspinner-toolbox-joomla-0.102.1.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.102.2/webspinner-toolbox-joomla-0.102.2.zip</downloadurl>
     </downloads>
-    <sha512>b832f3ddda1912f5adeb01c9e0ac6de5bc0ff144ef31033424cca439856049e5526aa3851fed2509eda74c11b9f79fcbae0465f41345355c9fe1a49f71a3820e</sha512>
+    <sha512>0011973cbf9fd7c56872379a3d64914e26ff96756648726e333a9a91c33aff702d3db3ebea024222477f69aa39bc877e71f4c8b749ecdaad247fb7a8f073b78e</sha512>
     <tags><tag>stable</tag></tags>
     <maintainer>Webspinner Internet Service</maintainer>
     <maintainerurl>https://www.webspinnerdesign.nl</maintainerurl>

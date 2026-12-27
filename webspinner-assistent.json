@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.104.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.104.0/webspinner-toolbox-wordpress-0.104.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.104.0",
+  "version": "0.104.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.104.1/webspinner-toolbox-wordpress-0.104.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.104.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-27",
-  "changelog": "<h4>0.104.0</h4><ul><li>**SEO: staat het antwoord vooraan?** Is een kop een vraag en begint de tekst eronder met een lange alinea, dan vraagt de controle om het antwoord in de eerste twee of drie zinnen. Werkt in elke taal.</li><li>**SEO: datum en auteur bij nieuws.** Eén punt voor de hele site als bezoekers die niet zien bij nieuwsberichten.</li><li>**SEO: gestructureerde gegevens (JSON-LD) nagekeken**: onleesbare code, hetzelfde bedrijf of bericht twee keer met andere gegevens, en een naam of telefoonnummer dat niet klopt met de pagina. Met erbij waar het vandaan komt. Er wordt niets vanzelf weggehaald.</li><li>**Guard: de naam van het CMS verborgen** in de kop van de pagina en in RSS/Atom. Een eigen naam van Admin Tools blijft staan. Uit te zetten bij de instellingen van Guard. Scheelt alleen simpele robots; bijwerken blijft het belangrijkste.</li><li>**AI-vindbaarheid: llms.txt telt niet meer mee in de score**; Google heeft hem niet nodig. Maken kan nog steeds.</li><li>Hersteld (Joomla): de tijdslimiet van de SEO-controle werkte na de eerste pagina niet meer, waardoor de koppeling op grote sites kon vastlopen.</li><li>Joomla en WordPress.</li></ul>"
+  "changelog": "<h4>0.104.1</h4><ul><li>**Hersteld (Joomla): de gratis Akeeba Backup en Admin Tools bijwerken lukte niet** (\"Failed to extract file\"). De Toolbox zette de Download ID ook achter het adres van de gratis versie; die hoort alleen bij Pro. Na deze update wordt dat vanzelf rechtgezet en worden mislukte downloads opgeruimd.</li><li>Foutmeldingen bij het bijwerken zijn leesbaar en tonen nooit een Download ID.</li></ul>"
 }

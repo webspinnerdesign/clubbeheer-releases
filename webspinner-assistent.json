@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.109.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.109.0/webspinner-toolbox-wordpress-0.109.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.109.0",
+  "version": "0.109.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.109.1/webspinner-toolbox-wordpress-0.109.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.109.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-28",
-  "changelog": "<h4>0.109.0</h4><ul><li>**YOOtheme Pro vanaf nul via de Claude-app.** Een voettekst beginnen kan nu ook als er nog geen was (Joomla en WordPress). In WordPress ook een nieuwe YOOtheme-pagina, en een gewone pagina omzetten (`layout_start`); de oude inhoud is terug te zetten.</li><li>**Webshop in YOOtheme Pro (WordPress met WooCommerce).** De onderdelen van YOOtheme voor WooCommerce zijn te plaatsen: productenlijst, foto's, prijs, bestelknop, passende producten enzovoort. Zo krijgen de productpagina en de afdelingen een eigen template.</li><li>Nieuwe templates en voetteksten krijgen de versie van YOOtheme mee, zodat YOOtheme ze niet als een oude indeling omzet.</li><li>Een pagina omzetten gaat nooit vanzelf live, overschrijft geen werk dat intussen is gedaan, en een voorstel bewerken in het beheer laat de indeling heel. Twee wachtende voorstellen voor de voettekst vullen elkaar aan.</li></ul>"
+  "changelog": "<h4>0.109.1</h4><ul><li>**Bladeren (pagination) kan in een YOOtheme-template worden gezet**, voor lijsten met meer dan één pagina.</li><li>De breedte en hoogte van het logo mogen ook als tekst worden opgegeven; ze werden voor een afbeelding aangezien.</li></ul>"
 }

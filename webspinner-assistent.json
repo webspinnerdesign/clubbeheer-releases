@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.106.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.106.0/webspinner-toolbox-wordpress-0.106.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.106.0",
+  "version": "0.107.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.107.0/webspinner-toolbox-wordpress-0.107.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.107.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-28",
-  "changelog": "<h4>0.106.0</h4><ul><li>**Kapotte links: robots staan apart.** Adressen die robots en scanners proberen (`/config.json`, `/env.js`, `/wp-json`, onderdelen van Joomla en WordPress, geraden sitemaps) en technische bestanden staan ingeklapt onder de lijst, met een knop om ze op te ruimen. De lijst zelf toont alleen nog adressen waar een bezoeker op kan komen, en de tegel op het dashboard telt de robots niet meer mee.</li><li>Raakt de lijst vol (1000 adressen), dan gaan robots er als eerste uit en blijven echte kapotte links staan.</li><li>Joomla en WordPress.</li></ul>"
+  "changelog": "<h4>0.107.0</h4><ul><li>**Producten toevoegen en wijzigen in de webshop (WordPress met WooCommerce).** Nieuw onderdeel Producten in het klantdashboard op de website, voor telefoon en computer: foto maken, in een paar woorden zeggen wat het is, en de naam, tekst en afdeling worden voorgesteld. Prijs erbij en het product staat in de winkel.</li><li>Wijzigen: naam, tekst, foto's, prijs, aanbieding, afdeling en maten of kleuren. Uitverkocht zetten met één tik in de lijst. Zoeken en filteren op aanbieding, uitverkocht en niet in de winkel.</li><li>Elke wijziging is terug te zetten. Is het product daarna nog veranderd (bijvoorbeeld door een bestelling), dan wordt niets overschreven.</li><li>Alleen de tekst laten schrijven kost AI-tegoed (licht model, telt mee in de maandlimiet, hooguit 40 keer per uur per gebruiker).</li><li>In de Claude-app van de beheerder: producten zoeken, lezen en voorstellen (`find_products`, `read_product`, `propose_product`).</li><li>Staat vanzelf aan op een site met WooCommerce, in de pakketten Zorgeloos en Groei; uit te zetten bij Abonnement. Op andere sites verandert er niets.</li></ul>"
 }

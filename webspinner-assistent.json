@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.105.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.105.0/webspinner-toolbox-wordpress-0.105.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.105.0",
+  "version": "0.105.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.105.1/webspinner-toolbox-wordpress-0.105.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.105.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
-  "date": "2026-12-27",
-  "changelog": "<h4>0.105.0</h4><ul><li>**Vangnet op de website** (`Core\\PageParts`): gaat een onderdeel dat de Toolbox aan een pagina toevoegt stuk (meldknop, pop-ups, slotje, teller, bedrijfsgegevens enz.), dan ziet de bezoeker gewoon de pagina zonder dat onderdeel. Het staat daarna tien dagen lang als oranje punt in het onderhoudsrapport, met de plek in de code en zonder gegevens van bezoekers.</li><li>**Website bekijken zonder de Toolbox**: knop bij Instellingen → Onderhoud en updates. Laat zien of een storing door de Toolbox komt. Doorklikken kan; de ondertekende link werkt een uur en de pagina wordt niet bewaard of door Google opgenomen.</li><li>**Pagina's zonder extra's van de Toolbox**: per pagina (`/contact`), map (`/agenda/*`) of component (`com_…`, alleen Joomla) uit te zetten.</li><li>**SEO: staat er een volgende stap op de pagina?** Eén punt voor de hele site met de pagina's waar geen knop, formulier, telefoonnummer of mailadres in de pagina zelf staat. Menu, voet, zoekveld, inlogblok, nieuws en vaste pagina's zoals de privacyverklaring tellen niet mee.</li><li>**Klaar voor AI-assistenten**: de toegankelijkheidscontrole meldt nu ook links die alleen \"klik hier\" heten, en mail- en telefoonvelden die niet vanzelf worden ingevuld.</li><li>**Bedrijfsgegevens overal gelijk**: een jaar na de laatste keer opslaan vraagt het onderhoudsrapport om naam, adres en openingstijden na te kijken, ook in het Google-bedrijfsprofiel en op LinkedIn.</li><li>**XML-sitemap meteen bij** na een wijziging in het Joomla-menu, niet pas 's nachts.</li><li>Wie door het beheerslot niet in de Toolbox mag, ziet in de melding het adres van zijn eigen dashboard op de website.</li><li>Maandmail van Guard: vraagt om een mail in plaats van te bellen. Hersteld: waarschuwing in het foutlogboek bij YOOtheme-menu's (Joomla).</li><li>**Klantrapport: hoeveel lichter de foto's zijn geworden**, in gewone taal. Alleen als het minstens een tiende scheelt; teruggezette foto's tellen niet mee.</li><li>Joomla en WordPress.</li></ul>"
+  "date": "2026-12-28",
+  "changelog": "<h4>0.105.1</h4><ul><li>**Doorgeefluik, betaalde vermeldingen:** een betaling wordt alleen nog vanzelf geboekt als het e-mailadres én de bedrijfsnaam bij dezelfde klant in HostFact staan. Hoofdletters, leestekens en bv/vof tellen niet mee. Klopt de naam niet, dan gebeurt er niets in HostFact en krijgt de eigenaar een mail om zelf de klant te kiezen.</li><li>Een latere opzegging van zo'n bedrijf raakt nooit het abonnement van de andere klant met hetzelfde e-mailadres.</li><li>Op de websites zelf verandert er niets.</li></ul>"
 }

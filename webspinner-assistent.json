@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.109.2",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.109.2/webspinner-toolbox-wordpress-0.109.2.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.109.2",
+  "version": "0.110.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.110.0/webspinner-toolbox-wordpress-0.110.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.110.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-29",
-  "changelog": "<h4>0.109.2</h4><ul><li>FormSpin 0.7.0 zit in het pakket: herkent reclame en zet die in een aparte map Spam.</li><li>Klantdashboard: berichten in de map Spam van FormSpin staan niet tussen de inzendingen en tellen niet mee.</li></ul>"
+  "changelog": "<h4>0.110.0</h4><ul><li>**Guard kijkt of er een ernstig lek in PHP zelf zit** (nu PHP2Shell van 21 oktober 2026). Voorheen kreeg bijvoorbeeld PHP 8.3.25 groen, omdat 8.3 nog wordt ondersteund.</li><li>Hosters repareren een lek vaak zonder het versienummer te veranderen. Guard kijkt daarom ook wanneer PHP op de server is gebouwd. Is dat na het lek, dan komt er geen melding. Is het niet te zien, dan staat er \"nakijken\" (oranje) en niet dat de site lek is.</li><li>Heeft de hosting het lek gerepareerd, dan is de melding af te vinken, ook via de Claude-app. Voor dezelfde PHP-versie komt ze niet terug.</li><li>Ook op het scherm Beveiliging, in het klantdashboard en in het onderhoudsrapport. Nieuwe lekken in PHP komen mee met de dagelijkse kennis van Guard, zonder nieuwe versie van de Toolbox.</li></ul>"
 }

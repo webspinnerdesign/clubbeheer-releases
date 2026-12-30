@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.111.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.111.0/webspinner-toolbox-wordpress-0.111.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.111.0",
+  "version": "0.112.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.112.0/webspinner-toolbox-wordpress-0.112.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.112.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
-  "date": "2026-12-29",
-  "changelog": "<h4>0.111.0</h4><ul><li>**Het menu in WordPress heet nu Webspinner Toolbox** (was nog \"Assistent\"). Ook het vak bij het bewerken van een pagina, het tabblad in Joomla, de instellingen en de mail van de meldknop.</li><li>**SEO: staat in de titel van de homepage wat het bedrijf doet, en waar?** De plaats telt alleen bij een lokaal bedrijf waarvan de bedrijfsgegevens zijn ingevuld; ook een streek of provincie is goed.</li><li>**SEO: vergeten voorbeeldtekst** (\"lorem ipsum\", [INVULLEN]) wordt per pagina gemeld.</li><li>**Guard ziet PHP-bestanden op een vreemde plek**, zoals los in de map plugins of in een map die bij geen enkele extensie hoort, ook als ze er al stonden voordat Guard kwam. Zo'n achterdeur bleef op een gehackte site onopgemerkt. Resten van verwijderde extensies staan apart, zonder mail.</li><li>**Guard, minder vals alarm:** een lek in Joomla 6 telt niet meer voor een bijgewerkte Joomla 5.4 (en zo ook bij WordPress en extensies). Een nieuwe .htaccess die alleen afschermt (ACF-galerij) geeft geen melding.</li><li>**Guard:** code die achter commentaar verstopt zit, telt niet meer als een leeg bestand.</li><li>**Bijwerken (Joomla):** na elke update wordt de echte versie nagelezen; \"gelukt\" terwijl de oude versie er nog staat kan niet meer. FormSpin gaat vóór de Toolbox.</li><li>**Installeren via de app (WordPress):** een nieuwere zip van een plugin die er al staat, werkt de plugin bij. Een oudere versie of een andere plugin in dezelfde map wordt geweigerd.</li></ul>"
+  "date": "2026-12-30",
+  "changelog": "<h4>0.112.0</h4><ul><li>**Foto, titel en tekst bij delen op Facebook, WhatsApp en LinkedIn**, vanzelf op elke pagina (Joomla en WordPress). Titel en tekst komen van de pagina zelf. De foto is die van het artikel, anders de eerste grote foto op de pagina, anders een vaste foto per site.</li><li>Regelt een andere plugin of het thema dit al, dan doet de Toolbox niets.</li><li>Aan of uit en de vaste foto: Instellingen → Onderhoud en updates → Toolbox op de website. Ook via de app (`share_enabled`, `share_image`).</li></ul>"
 }

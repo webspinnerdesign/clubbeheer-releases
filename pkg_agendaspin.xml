@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+  <update>
+    <name>AgendaSpin</name>
+    <description>Eenvoudige agenda voor Joomla die je op de website zelf bijwerkt.</description>
+    <element>pkg_agendaspin</element>
+    <type>package</type>
+    <version>0.1.0</version>
+    <client>site</client>
+    <infourl title="AgendaSpin 0.1.0">https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/agendaspin-v0.1.0</infourl>
+    <downloads>
+      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_agendaspin-0.1.0.zip</downloadurl>
+    </downloads>
+    <sha512>de55ca53ec3ded06274706cb046dd5a33ae0ea2a0306d23917d43def37270191081b383a9d1ed397e9b75f0db2d25a8ea1069f647071a757ac142c0e38653dac</sha512>
+    <tags><tag>stable</tag></tags>
+    <maintainer>WebSpinner internet service</maintainer>
+    <maintainerurl>https://www.webspinnerdesign.nl</maintainerurl>
+    <targetplatform name="joomla" version="(5|6)\.[0-9]+"/>
+    <php_minimum>8.1</php_minimum>
+  </update>
+</updates>

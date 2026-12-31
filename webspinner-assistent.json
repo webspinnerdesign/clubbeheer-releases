@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.113.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.113.0/webspinner-toolbox-wordpress-0.113.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.113.0",
+  "version": "0.114.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.114.0/webspinner-toolbox-wordpress-0.114.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.114.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-31",
-  "changelog": "<h4>0.113.0</h4><ul><li>**Formulieren: alle sites leren samen van spam.** Een reclamewebsite die op één site is aangewezen met *Dit is spam*, herkennen de andere sites ook, meestal binnen twee uur. Alleen vingerafdrukken gaan naar onze server, nooit namen, mailadressen of tekst. Uit te zetten bij Guard (Leren van andere sites). Alleen Joomla, met FormSpin 0.8.0.</li><li>**Guard meldt een spamgolf op de formulieren** aan WebSpinner. De berichten staan dan in de map Spam en de klant krijgt er geen mail van.</li><li>FormSpin 0.8.0 zit in het pakket.</li></ul>"
+  "changelog": "<h4>0.114.0</h4><ul><li>**Formulieren: bewaartermijn via de app.** `propose_form` kan de termijn zetten (`retention_days`) en `read_form` laat zien hoeveel inzendingen er staan en hoeveel daarvan ouder zijn dan 30, 90 en 365 dagen. Alleen aantallen, nooit inhoud. Wordt de termijn korter, dan staat in het voorstel hoeveel inzendingen er definitief verdwijnen.</li><li>Een nieuw formulier bewaart inzendingen 90 dagen, bij inschrijven of betalen 365. Bestaande formulieren veranderen niet.</li><li>Balbooa eruit: oude inzendingen die langer geleden zijn dan de bewaartermijn van het nieuwe formulier gaan niet mee.</li><li>FormSpin 0.9.0 zit in het pakket.</li></ul>"
 }

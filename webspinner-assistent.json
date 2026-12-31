@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.112.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.112.0/webspinner-toolbox-wordpress-0.112.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.112.0",
+  "version": "0.113.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.113.0/webspinner-toolbox-wordpress-0.113.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.113.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
-  "date": "2026-12-30",
-  "changelog": "<h4>0.112.0</h4><ul><li>**Foto, titel en tekst bij delen op Facebook, WhatsApp en LinkedIn**, vanzelf op elke pagina (Joomla en WordPress). Titel en tekst komen van de pagina zelf. De foto is die van het artikel, anders de eerste grote foto op de pagina, anders een vaste foto per site.</li><li>Regelt een andere plugin of het thema dit al, dan doet de Toolbox niets.</li><li>Aan of uit en de vaste foto: Instellingen → Onderhoud en updates → Toolbox op de website. Ook via de app (`share_enabled`, `share_image`).</li></ul>"
+  "date": "2026-12-31",
+  "changelog": "<h4>0.113.0</h4><ul><li>**Formulieren: alle sites leren samen van spam.** Een reclamewebsite die op één site is aangewezen met *Dit is spam*, herkennen de andere sites ook, meestal binnen twee uur. Alleen vingerafdrukken gaan naar onze server, nooit namen, mailadressen of tekst. Uit te zetten bij Guard (Leren van andere sites). Alleen Joomla, met FormSpin 0.8.0.</li><li>**Guard meldt een spamgolf op de formulieren** aan WebSpinner. De berichten staan dan in de map Spam en de klant krijgt er geen mail van.</li><li>FormSpin 0.8.0 zit in het pakket.</li></ul>"
 }

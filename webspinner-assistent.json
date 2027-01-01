@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.114.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.114.0/webspinner-toolbox-wordpress-0.114.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.114.0",
+  "version": "0.115.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.115.0/webspinner-toolbox-wordpress-0.115.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.115.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
-  "date": "2026-12-31",
-  "changelog": "<h4>0.114.0</h4><ul><li>**Formulieren: bewaartermijn via de app.** `propose_form` kan de termijn zetten (`retention_days`) en `read_form` laat zien hoeveel inzendingen er staan en hoeveel daarvan ouder zijn dan 30, 90 en 365 dagen. Alleen aantallen, nooit inhoud. Wordt de termijn korter, dan staat in het voorstel hoeveel inzendingen er definitief verdwijnen.</li><li>Een nieuw formulier bewaart inzendingen 90 dagen, bij inschrijven of betalen 365. Bestaande formulieren veranderen niet.</li><li>Balbooa eruit: oude inzendingen die langer geleden zijn dan de bewaartermijn van het nieuwe formulier gaan niet mee.</li><li>FormSpin 0.9.0 zit in het pakket.</li></ul>"
+  "date": "2027-01-01",
+  "changelog": "<h4>0.115.0</h4><ul><li>**Rekentool en keuzehulp op een pagina** (Joomla en WordPress). De bezoeker vult iets in en ziet meteen een bedrag, of beantwoordt een paar vragen en krijgt een advies. Maken gaat via de app of een opdracht (`make_calculator`), plaatsen met het gewone voorstel, dus met voorbeeld en terugzetten.</li><li>De assistent levert alleen vragen, prijzen en een formule; nooit eigen code. Eén vast script van ons rekent, met een eigen lezer voor de formule (geen eval). De tool neemt lettertype en hoofdkleur van de site over en is te bedienen met het toetsenbord.</li><li>Bij een bedrag is een regel verplicht of het een schatting is en of het incl. of excl. btw is.</li><li>Blijft werken zonder geldige sleutel. Zonder JavaScript of zonder de Toolbox staat er gewone, leesbare tekst.</li></ul>"
 }
